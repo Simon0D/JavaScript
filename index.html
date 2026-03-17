@@ -1,14 +1,36 @@
 <!DOCTYPE html>
 <html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JS Gyak</title>
     <link rel="stylesheet" href="style.css">
-    <script></script>
 </head>
+
 <body>
     <h1>JS Gyak</h1>
     <p>Ez egy JavaScript gyakorlat lesz.</p>
+    <hr />
+    <div class="menuStilus" id="menuItem">
+        <a href="http://www.metropolitan.hu" target="_blank">metu</a>
+        <a href="http://www.mome.hu" target="_blank">mome</a>
+        <a href="http://www.mke.hu" target="_blank">mke</a>
+        <a href="http://www.elte.hu" target="_blank">elte</a>
+    </div>
+    <hr />
+    <div id="gombok">
+        <button id="helloGomb">Hello</button>
+    </div>
+    <script>
+
+        //ez itt a függvény
+        var helloGombFuggveny = function () {
+            confirm('ok');
+        }
+        var gombForras = document.getElementById('helloGomb');
+        gombForras.onclick = helloGombFuggveny;
+    </script>
 </body>
+
 </html>

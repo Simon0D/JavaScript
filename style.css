@@ -1,0 +1,37 @@
+.menuStilus{
+    background-color: olive;
+    width: 50vw;
+    height: 25vh;
+    border: 1px solid gray;
+    margin-top: 100px;
+    padding: 10px;
+    display: flex;
+    flex-direction: wrap;
+    justify-content: center;
+    gap: 20px;
+    align-content: center;
+    animation-name: cssAnimacio;
+    animation-duration: 4s;
+}
+@keyframes cssAnimacio{
+    from{
+        background-color: olive;
+    }
+    to{
+        background-color: orange;
+    }
+}
+
+.menuStilus a{
+    border: 1px dashed gray;
+    width: 20%;
+    height: auto;
+    border-radius: 10px;
+    background-color: rgba(255, 150, 150, 0.281);
+    border-color: rgba(150, 143, 255, 0.219);
+    align-self: center;
+    text-align: center;
+}
+.menuStilus a:hover{
+    background-color: orange;
+}
